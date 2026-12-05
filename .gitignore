@@ -39,3 +39,18 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local development and verification
+/work/
+
+# local IDE settings
+/.idea/
+
+# browser test artifacts
+/playwright-report/
+/test-results/
+/blob-report/
+/playwright/.cache/
+
+# private local maintenance notes
+/README.md

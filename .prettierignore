@@ -1,0 +1,6 @@
+node_modules
+.next
+out
+work
+package-lock.json
+AGENTS.md

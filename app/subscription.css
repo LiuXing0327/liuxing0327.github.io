@@ -1,0 +1,96 @@
+.rss-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(500px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 15px;
+  line-height: 1.8;
+  text-align: left;
+}
+.rss-dialog::backdrop {
+  background: rgb(0 0 0 / 45%);
+}
+.rss-dialog-content {
+  padding: 24px;
+}
+.rss-dialog-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.rss-dialog-heading h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+}
+.rss-close {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--control-radius);
+  font-size: 26px;
+}
+.rss-close:hover {
+  background: var(--surface-container);
+}
+.rss-dialog p,
+.rss-dialog ol {
+  color: var(--muted);
+}
+.rss-dialog ol {
+  margin: 18px 0;
+  padding-left: 22px;
+  list-style: decimal;
+}
+.rss-dialog label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+.rss-dialog input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--control-radius);
+  background: var(--background);
+  color: var(--ink);
+  padding: 10px 12px;
+  font-size: 14px;
+}
+.rss-dialog-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 16px;
+}
+.rss-dialog-actions > a {
+  color: var(--blue);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.rss-status {
+  min-height: 1.8em;
+  margin: 12px 0 0;
+  font-size: 13px;
+}
+.project-screenshots-grid figure > a {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  border-radius: 18px;
+}
