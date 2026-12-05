@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
-import { PageEntrance } from "@/components/page-entrance";
 import { getAllPosts } from "@/lib/posts";
 import { createPageMetadata } from "@/lib/metadata";
 import { absoluteUrl, assetPath, site } from "@/lib/site";
@@ -38,7 +37,6 @@ export default function RootLayout({
         <a href="#main-content" className="skip-link">
           跳到正文
         </a>
-        <PageEntrance />
         <Header posts={getAllPosts()} />
         {children}
         <Footer />

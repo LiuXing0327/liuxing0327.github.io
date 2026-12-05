@@ -732,9 +732,6 @@
   .status-dot {
     animation: none !important;
   }
-  .page-entrance {
-    display: none;
-  }
   button,
   .button,
   .icon-button,

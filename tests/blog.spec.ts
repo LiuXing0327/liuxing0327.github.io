@@ -12,11 +12,6 @@ test("home, filtering, empty state and search work", async ({
   await page.goto("/");
   await expect(page.locator(".github-header")).toHaveCount(0);
   await expect(page.locator(".hero")).toHaveCount(0);
-  await expect(page.locator(".page-entrance")).toBeVisible();
-  await expect(page.locator(".silk-path-primary")).toHaveCSS(
-    "animation-name",
-    "silk-launch-retract",
-  );
   await expect(page.locator(".home-main")).toHaveCSS(
     "padding-bottom",
     isMobile ? "36px" : "56px",
@@ -431,7 +426,6 @@ test("reduced motion keeps short fades and disables continuous motion", async ({
     "animation-name",
     "meteor-fade-in",
   );
-  await expect(page.locator(".page-entrance")).toHaveCSS("display", "none");
   await page.locator(".search-trigger").hover();
   await expect(page.locator(".search-trigger")).toHaveCSS("transform", "none");
 });
